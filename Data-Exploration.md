@@ -3,9 +3,13 @@
 
 ## Results from Knime Workflow:
 
+***
+
 Age Histogram shows a high number of missing values
 ![Age Histogram](https://cl.ly/3T0s2m3G3w2m/Image%202017-02-17%20at%207.25.27%20pm.png)
 
+
+***
 
 ### Box and Whiskers Plots
 Age also has some outliers so using averages will misrepresent the overall data.
@@ -19,5 +23,10 @@ The same goes for 'fares'...
 
 
 
+***
+
 ### Scatter Plots
 ![Scatter Plot Matrix](https://cl.ly/0D0F1A1J2t1d/Image%202017-02-17%20at%207.36.46%20pm.png)
+
+
+***
