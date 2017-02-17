@@ -37,7 +37,7 @@ The same goes for 'fares'...
 
 ### Correlation Matrix
 
-![Correlation Numerical](https://cl.ly/3w0x3T1e251B) 
+![Correlation Numerical](https://cl.ly/3w0x3T1e251B/Image%202017-02-17%20at%207.44.09%20pm.png) 
 
 ***
 
