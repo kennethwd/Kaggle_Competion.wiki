@@ -44,6 +44,7 @@ The same goes for 'fares'...
 ### Cluster Analysis
 K-means
 ![Cluster analysis K-means](https://cl.ly/2p12402O2C3L/Image%202017-02-17%20at%207.47.07%20pm.png)
-
+***
 Hierarchical (Dendrogram)
-![Hierarchical chart](https://cl.ly/2K342r1V043A)
+![Hierarchical chart](https://cl.ly/2K342r1V043A/Image%202017-02-17%20at%207.54.57%20pm.png)
+***
