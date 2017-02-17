@@ -12,13 +12,13 @@ Age Histogram shows a high number of missing values
 ***
 
 ### Box and Whiskers Plots
-Age also has some outliers so using averages will misrepresent the overall data.
+> Age also has some outliers so using averages will misrepresent the overall data.
 ![Age BoxnWhiskers](https://cl.ly/1p271U3O3x2U/Image%202017-02-17%20at%207.29.04%20pm.png)
 
-SibSP also has some outliers so using averages will misrepresent the overall data.
+> SibSP also has some outliers so using averages will misrepresent the overall data.
 ![SibSP BoxnWhiskers](https://cl.ly/0c441H1J1F0b/Image%202017-02-17%20at%207.32.08%20pm.png)
 
-The same goes for 'fares'...
+> The same goes for 'fares'...
 ![Fares BoxnWhiskers](https://cl.ly/2B25310F452Z/Image%202017-02-17%20at%207.34.57%20pm.png)
 
 
